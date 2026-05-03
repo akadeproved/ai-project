@@ -1,0 +1,1 @@
+ai web chat project  projeto de ia com integração completa entre frontend e backend.  desenvolvi uma aplicação web com sistema de chat em tempo real, onde o usuário interage com uma ia construída em python através de uma api.  stack utilizada:  front: HTML, javascript back: Python comunicação via api
